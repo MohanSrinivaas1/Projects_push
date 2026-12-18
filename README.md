@@ -1,7 +1,6 @@
 # Projects_push
 Data Analytics_Projects
 
-
 # Cafe Sales Data Cleanup & Performance Report
 
 ## Project Overview
