@@ -31,7 +31,7 @@ a cafe sales dataset containing approximately
 | Data Profiling | Completed |
 | Data Standardization | Completed |
 | Missing Value Recovery | Completed |
-| Data Cleaning Decisions | In Progress |
+| Data Cleaning Decisions | Completed |
 | Sales Analysis | Pending |
 | Dashboard | Pending |
 
